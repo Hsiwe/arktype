@@ -15,18 +15,18 @@
 			"gzipBytes": 1935
 		},
 		{
+			"fileName": "arktype/precompiled/download/index.ts",
+			"libraryName": "arktype/precompiled",
+			"version": "3.0.4",
+			"bytes": 5433,
+			"gzipBytes": 1485
+		},
+		{
 			"fileName": "@remix-run/data-schema/download/index.ts",
 			"libraryName": "@remix-run/data-schema",
 			"version": "1.0.0",
 			"bytes": 5464,
 			"gzipBytes": 1923
-		},
-		{
-			"fileName": "arktype/precompiled/download/index.ts",
-			"libraryName": "arktype/precompiled",
-			"version": "2.2.9",
-			"bytes": 5568,
-			"gzipBytes": 1547
 		},
 		{
 			"fileName": "typia/download/index.ts",
@@ -269,16 +269,16 @@
 		{
 			"fileName": "arktype/download/index.ts",
 			"libraryName": "arktype",
-			"version": "2.2.9",
-			"bytes": 293705,
-			"gzipBytes": 95390
+			"version": "3.0.4",
+			"bytes": 367361,
+			"gzipBytes": 118387
 		},
 		{
 			"fileName": "ata-validator/download/index.ts",
 			"libraryName": "ata-validator",
-			"version": "1.64.0",
-			"bytes": 524002,
-			"gzipBytes": 142076
+			"version": "1.66.5",
+			"bytes": 538663,
+			"gzipBytes": 147395
 		}
 	],
 	"unminified": [
@@ -292,9 +292,9 @@
 		{
 			"fileName": "arktype/precompiled/download/index.ts",
 			"libraryName": "arktype/precompiled",
-			"version": "2.2.9",
-			"bytes": 12414,
-			"gzipBytes": 2413
+			"version": "3.0.4",
+			"bytes": 12193,
+			"gzipBytes": 2311
 		},
 		{
 			"fileName": "superstruct/download/index.ts",
@@ -551,16 +551,16 @@
 		{
 			"fileName": "arktype/download/index.ts",
 			"libraryName": "arktype",
-			"version": "2.2.9",
-			"bytes": 534333,
-			"gzipBytes": 137960
+			"version": "3.0.4",
+			"bytes": 680971,
+			"gzipBytes": 173190
 		},
 		{
 			"fileName": "ata-validator/download/index.ts",
 			"libraryName": "ata-validator",
-			"version": "1.64.0",
-			"bytes": 910155,
-			"gzipBytes": 194712
+			"version": "1.66.5",
+			"bytes": 935379,
+			"gzipBytes": 201876
 		}
 	]
 }
